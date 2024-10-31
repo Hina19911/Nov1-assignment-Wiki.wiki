@@ -43,7 +43,7 @@ A heartfelt thanks to my kids, who’ve taught me the value of pursuing a meanin
 # License
 <h1 id="License"></h1>
 
-This work is licensed under the Apache License 2.0.
+This work is licensed under[the Apache License 2.0.](https://www.apache.org/licenses/LICENSE-2.0.txt)
 Content © 2024 by Hina. All rights reserved.
 
 
